@@ -1,14 +1,36 @@
 package main
 
 import (
+	"bufio"
 	"fmt"
+	"os"
+	"strings"
 
 	"github.com/gabbaserasyl123-dev/assignment1/library"
 )
 
 func main() {
+	scanner := bufio.NewScanner(os.Stdin)
 	lib := library.NewLibrary()
-	b := library.Book{ID: "B1", Title: "Go", Author: "Donovan"}
-	fmt.Println(lib.AddBook(b))
-	fmt.Println(lib.AddBook(b))
+
+	for {
+		fmt.Println("=== Main menu ===")
+		fmt.Println("1. Library 2. Shapes 3. Company 4. Bank 0. Exit")
+		fmt.Print("> ")
+		if !scanner.Scan() {
+			return
+		}
+
+		switch strings.TrimSpace(scanner.Text()) {
+		case "1":
+			lib.Menu(scanner)
+		case "2", "3", "4":
+			fmt.Println("Not implemented yet")
+		case "0":
+			fmt.Println("Bye")
+			return
+		default:
+			fmt.Println("Unknown option")
+		}
+	}
 }
