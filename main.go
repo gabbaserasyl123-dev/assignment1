@@ -7,6 +7,7 @@ import (
 	"strings"
 
 	"github.com/gabbaserasyl123-dev/assignment1/library"
+	"github.com/gabbaserasyl123-dev/assignment1/shapes"
 )
 
 func main() {
@@ -24,7 +25,9 @@ func main() {
 		switch strings.TrimSpace(scanner.Text()) {
 		case "1":
 			lib.Menu(scanner)
-		case "2", "3", "4":
+		case "2":
+			shapes.PrintAll()
+		case "3", "4":
 			fmt.Println("Not implemented yet")
 		case "0":
 			fmt.Println("Bye")
