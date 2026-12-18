@@ -6,6 +6,7 @@ import (
 	"os"
 	"strings"
 
+	"github.com/gabbaserasyl123-dev/assignment1/company"
 	"github.com/gabbaserasyl123-dev/assignment1/library"
 	"github.com/gabbaserasyl123-dev/assignment1/shapes"
 )
@@ -27,7 +28,9 @@ func main() {
 			lib.Menu(scanner)
 		case "2":
 			shapes.PrintAll()
-		case "3", "4":
+		case "3":
+			company.RunDemo()
+		case "4":
 			fmt.Println("Not implemented yet")
 		case "0":
 			fmt.Println("Bye")
