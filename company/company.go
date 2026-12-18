@@ -51,22 +51,3 @@ func (c *Company) ListEmployees() {
 		fmt.Println(e.GetDetails())
 	}
 }
-
-func RunDemo() {
-	c := NewCompany()
-
-	err := c.AddEmployee(1, FullTimeEmployee{ID: 1, Name: "Aida", MonthlySalary: 500000})
-	if err != nil {
-		fmt.Println("Error:", err)
-	}
-	err = c.AddEmployee(2, PartTimeEmployee{ID: 2, Name: "Timur", HourlyRate: 2500, HoursWorked: 40})
-	if err != nil {
-		fmt.Println("Error:", err)
-	}
-	err = c.AddEmployee(1, PartTimeEmployee{ID: 1, Name: "Duplicate", HourlyRate: 1000, HoursWorked: 10})
-	if err != nil {
-		fmt.Println("Error:", err)
-	}
-
-	c.ListEmployees()
-}

@@ -14,7 +14,7 @@ import (
 func main() {
 	scanner := bufio.NewScanner(os.Stdin)
 	lib := library.NewLibrary()
-
+	comp := company.NewCompany()
 	for {
 		fmt.Println("=== Main menu ===")
 		fmt.Println("1. Library 2. Shapes 3. Company 4. Bank 0. Exit")
@@ -29,7 +29,7 @@ func main() {
 		case "2":
 			shapes.PrintAll()
 		case "3":
-			company.RunDemo()
+			comp.Menu(scanner)
 		case "4":
 			fmt.Println("Not implemented yet")
 		case "0":
