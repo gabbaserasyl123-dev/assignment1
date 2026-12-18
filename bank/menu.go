@@ -17,7 +17,7 @@ func readAmount(scanner *bufio.Scanner) (float64, error) {
 func (a *BankAccount) Menu(scanner *bufio.Scanner) {
 	for {
 		fmt.Println("=== Bank ===")
-		fmt.Println("1. Deposit 2. Withdraw 3. Balance 4. History 0. Back")
+		fmt.Println("1. Deposit 2. Withdraw 3. Balance 4. Transaction history 0. Back")
 		fmt.Print("> ")
 		if !scanner.Scan() {
 			return
